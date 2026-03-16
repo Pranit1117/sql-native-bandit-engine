@@ -111,16 +111,6 @@ This project answers the second question — and it does it in SQL.
 
 Traditional machine learning happens in notebooks, gets exported to models, then deployed. This approach is different: **the database is the model**. Every query both learns and predicts.
 
-## Possible extensions
-
-Want to take this further? Here are some ideas:
-
-- Add more contextual features (time of day, user history, device type)
-- Implement epsilon-greedy as an alternative to Thompson Sampling
-- Build a dashboard showing regret over time
-- Scale to thousands of content variants
-- A/B test the bandit against traditional A/B testing (meta!)
-
 ## Author
 
 **Pranit Mehta**  
